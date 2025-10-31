@@ -1,0 +1,16 @@
+name = "cloudflare-5xx-notifier"
+main = "worker.js"
+compatibility_date = "2025-10-31"
+
+# Add your Cloudflare IDs
+account_id = "YOUR_ACCOUNT_ID_HERE"
+zone_id = "YOUR_ZONE_ID_HERE"
+
+[vars]
+ENVIRONMENT_NAME = "Production"
+ENABLE_NOTIFICATIONS = "true"
+
+# Configure routes for your domain
+[[routes]]
+pattern = "example.com/*"
+zone_id = "YOUR_ZONE_ID_HERE"
